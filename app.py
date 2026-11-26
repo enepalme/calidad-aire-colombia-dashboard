@@ -131,16 +131,16 @@ st.write(
 st.header("4. Hallazgos y recomendaciones para toma de decisiones")
 st.markdown("""
 **¿Qué analicé?**  
-Revisé registros históricos de monitoreo ambiental en Colombia provenientes del conjunto de datos de calidad del aire, observando dónde se concentran las mediciones, cómo se comportan los valores promedio y qué tan frecuentes son los picos altos.
+Revisé los registros historicos de la calidad del aire en Colombia para conocer como se encuentran distribuida las mediciones entre los departamnentos, cuales son los valores que aparecen en mayor frecuencia y en que lugares se presentan mediciones muy altas o fuera de lo habitual.
 
 **¿Qué encontré?**  
-La información no está repartida por igual en todo el país: unos pocos departamentos concentran la mayor cantidad de registros, y la mayoría de los promedios se mantienen en niveles moderados o bajos, mientras que un grupo menor de mediciones alcanza valores muy elevados.
+Encontré que los registros no estan distribuidos por igual en todos los departamentos. Algunos cuentan con una cantidad mayor de mediciones, mientras que otro cuentan con pocos datos. Tambien observe que la mayoria de los valores se mantienen bajos o moderados, aunque hay algunas mediciones bastantes altas que hacen que el promedio general aumente y que los datos presenten diferencia importantes..
 
 **¿Qué significa?**  
-Si se evalúa el panorama solo con un promedio general sin revisar los casos extremos ni el lugar donde ocurren, se puede subestimar dónde están los picos más altos o dónde falta cobertura de monitoreo.
+Esto quiere decir que no es suficiente con revisar solamente el promedio general de la calidad del aire, porque se pueden pasar por alto situaciones que ocurren en determinados lugares. por ejemplo, algunos puntos pueden presentar valores elevados, mientras que en otros no hay suficientes mediciones para conocer bien su situacion.
 
 **¿Qué se recomendaría?**  
-Priorizar el seguimiento detallado en las estaciones y departamentos con registros más altos y mayor recurrencia de excedencias, y complementar las zonas con menor número de mediciones antes de tomar decisiones operativas o de inversión.
+Considero que se deberia presentar mayor atencion a los departamentos y estaciones en donde se encontraron valores mas altos, ademas de revisar si estos aumentos se presentan con frecuencia. Tambien seria importante mejorar el monitoreo en los lugares donde existen pocos registros, para tener informacion mas completa y tomar mejores decisiones.
 """)
 
 n1, n2 = st.columns(2)
