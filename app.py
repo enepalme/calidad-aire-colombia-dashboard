@@ -17,13 +17,22 @@ def cargar_datos():
     df = pd.read_csv("calidad_aire.csv")
     df["Promedio"] = pd.to_numeric(df["Promedio"], errors="coerce")
     df = df.dropna(subset=["Promedio", "Nombre del Departamento"])
+    df["Nombre del Departamento"] = (
+        df["Nombre del Departamento"]
+        .astype(str)
+        .str.strip()
+        .str.normalize("NFKD")
+        .str.encode("ascii", errors="ignore")
+        .str.decode("utf-8")
+        .str.upper()
+    )
     if "Categoria_Promedio" not in df.columns:
         df["Categoria_Promedio"] = pd.qcut(
             df["Promedio"],
             q=3,
             labels=["Baja", "Media", "Alta"],
-            duplicates="drop"
-        ).astype(str)
+            duplicates="drop",
+        )
     return df
 
 df = cargar_datos()
